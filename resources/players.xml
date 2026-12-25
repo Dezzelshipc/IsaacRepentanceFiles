@@ -95,6 +95,7 @@
 		<hair gfx="Character_009_EdenHair52.png" />
 		<hair gfx="Character_009_EdenHair53.png" />
 		<hair gfx="Character_009_EdenHair54.png" />
+		<hair gfx="Character_009_EdenHair55.png" />
 	</player>
 	<!-- starting item was D4 (284), now Eternal D6 (609) -->
 	<player id="10" name="#THE_LOST_NAME" skin="Character_012_TheLost.png" hp="0" armor="1" coins="1" items="609" achievement="82"

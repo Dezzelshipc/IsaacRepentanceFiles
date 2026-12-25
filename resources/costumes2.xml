@@ -54,7 +54,7 @@
 	<costume id="56" anm2path="035x_Sol2.anm2" type="none" priority="10" />
 	<costume id="57" anm2path="007x_ItHurts2.anm2" type="none" priority="10" hasSkinAlt="true" hasOverlay="true" />
 	<costume id="58" anm2path="040x_Mars_steam.anm2" type="none" hasOverlay="true" priority="-1" />
-	<costume id="59" anm2path="663_ToothAndNail_Statue.anm2" type="none" priority="51" skinColor="5" overwriteColor="true" />
+	<costume id="59" anm2path="663_ToothAndNail_Statue.anm2" type="none" priority="100" skinColor="5" overwriteColor="true" />
 	
 	<costume id="60" anm2path="335_Soul.anm2" type="none" />
 	<costume id="62" anm2path="n_reverse_empress.anm2" type="none" priority="100" />

@@ -57,9 +57,16 @@ void main()
 	
 	if(CurrentDir.x != 0.0 || CurrentDir.y != 0.0)
 	{
-		gradientSum *= 0.5;
-		gradientSum -= waterGradientLinear(tc, Time, -CurrentDir, 0.3, 100.0, 0.3, 1.4);
-		gradientSum -= waterGradientLinear(tc, Time, vec2(CurrentDir.y, CurrentDir.x), 0.12, 600.0, 0.0, 1.0);
+		if(CurrentDir.x < -1000.0)
+		{
+			gradientSum *= 0.0;
+		}
+		else
+		{
+			gradientSum *= 0.5;
+			gradientSum -= waterGradientLinear(tc, Time, -CurrentDir, 0.3, 100.0, 0.3, 1.4);
+			gradientSum -= waterGradientLinear(tc, Time, vec2(CurrentDir.y, CurrentDir.x), 0.12, 600.0, 0.0, 1.0);
+		}
 	}
 	
 	vec3 n = normalize(vec3(gradientSum, -1.0));

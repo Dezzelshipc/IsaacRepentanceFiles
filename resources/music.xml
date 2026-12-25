@@ -129,5 +129,9 @@
 
 <!-- REPENTANCE+ BEGIN -->
 	<track id="119" name="Deathmatch" path="Repentance/Deathmatch.ogg" loop="true" />
+	<track id="120" name="Title Screen (Christmas)" path="Repentance/events/xmas/Title Screen Xmas 2026 loop.ogg" loop="true" />
+	<track id="121" name="Basement (Christmas)" path="Repentance/events/xmas/Diptera Sonata Christmas 2026 loop.ogg" loop="true" />
+	<track id="122" name="Boss (Christmas)" path="Repentance/events/xmas/Crusade Christmas 2026.ogg" loop="true" />
+	<track id="123" name="Boss (Cathedral - Christmas)" path="Repentance/events/xmas/Infanticide Christmas 2026 loop.ogg" loop="true" />
 <!-- REPENTANCE+ END -->
 </music>

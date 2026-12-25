@@ -36,9 +36,11 @@ void main(void)
 	speed = 2.0;
 	vec2 uv2 = mirrorclamp((texcoord-center)*(1.0+0.05*amount) + center + amp * sin(freq * 3.141593 * Ratio.xy * (TexCoord0.yx - Ratio.wz) + speed*time), TextureSize.xy);
 	
+	vec2 uv3 = texcoord + vec2(0.5, 0.5) - center;
+	
 	vec3 rgb = mix(texture2D(Texture0, uv).xyz, texture2D(Texture0, uv2).xyz, 0.5);
-	rgb += vec3(1.0, 1.0, 1.0) * 0.05 * pow(max(0.0, sin(speed*time+dot(texcoord, vec2(-1.0, 1.0)))), 20.0);
-	rgb += vec3(0.05, 0.05, 0.05) + 0.2 * vec3(texcoord.x, texcoord.y, 1.0 - texcoord.x - texcoord.y);
+	rgb += vec3(1.0, 1.0, 1.0) * 0.05 * pow(max(0.0, sin(speed*time+dot(uv3, vec2(-1.0, 1.0)))), 20.0);
+	rgb += vec3(0.05, 0.05, 0.05) + 0.2 * vec3(uv3.x, uv3.y, 1.0 - uv3.x - uv3.y);
 	rgb *= (1.0 - 10.0* amount);
 	
 	

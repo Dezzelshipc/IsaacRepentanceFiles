@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <stringtable>
-    <info version="1.0" modified="Tue Nov 17 15:58:59 2026" modifiedby="Jerm"/>
+    <info version="1.0" modified="Thu Dec 3 12:46:43 2026" modifiedby="Jerm"/>
     <languages>
         <language id="21" index="0" name="Key"/>
         <language id="0" index="1" name="English"/>
@@ -1375,6 +1375,26 @@
         </key>
         <key name="WASTED">
             <string>WASTED</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="ITEM_DESCRIPTIONS_ON">
+            <string>Item descriptions ON</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="ITEM_DESCRIPTIONS_OFF">
+            <string>Item descriptions OFF</string>
             <string></string>
             <string></string>
             <string></string>
@@ -19524,6 +19544,126 @@
             <string>Schwelge im Tod</string>
             <string>Deleitate de la muerte</string>
             <string>Délecte-toi de la mort</string>
+        </key>
+        <key name="CANDY_CANE_NAME">
+            <string>Candy Cane</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="CANDY_CANE_DESCRIPTION">
+            <string>It's sharp!</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="STOCKING_NAME">
+            <string>Stocking</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="STOCKING_DESCRIPTION">
+            <string>Filled with goodies</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="NAUGHTY_LIST_NAME">
+            <string>Naughty List</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="NAUGHTY_LIST_DESCRIPTION">
+            <string>Hopefully you're not on it</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="NORTH_POLE_NAME">
+            <string>North Pole</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="NORTH_POLE_DESCRIPTION">
+            <string>Little helpers</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="CHRISTMAS_LOVE_NAME">
+            <string>Christmas Love</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="CHRISTMAS_LOVE_DESCRIPTION">
+            <string>Bauble shot</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="EGGNOG_NAME">
+            <string>Eggnog</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+        </key>
+        <key name="EGGNOG_DESCRIPTION">
+            <string>Tasty!</string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
+            <string></string>
         </key>
     </category>
     <category name="Curses">

@@ -741,7 +741,7 @@
 	</collectible>
 	<collectible id="161">
 		<info text="Grants an extra life, but Isaac resurrects as ??? when it triggers"/>
-		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust 5x Isaac's damage"/>
+		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust .5x Isaac's damage"/>
 	</collectible>
 	<collectible id="162">
 		<info text="Chance of gaining an invulnerability shield for 7 seconds upon taking damage"/>
@@ -772,8 +772,8 @@
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust .75x Isaac's damage"/>
 	</collectible>
 	<collectible id="168">
-		<info text="Replaces tears with an unlimited-use heavy damage missile strike"/>
-		<info text="Wield the pickaxe. Press attack buttons to swing it"/>
+		<info text="Replaces tears with an unlimited-use high damage missile strike"/>
+		<info text="Missile strikes the target after 1.5 seconds"/>
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 explosive locust 2x Isaac's damage"/>
 	</collectible>
 	<collectible id="169">
@@ -1191,7 +1191,7 @@
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 burning locust 1x Isaac's damage"/>
 	</collectible>
 	<collectible id="258">
-		<info text="Rerolls Isaac's stats and all collected items on pickup"/>
+		<info text="Rerolls Isaac's collected items on pickup"/>
 		<info text="This reroll effect triggers again at the start of each new floor"/>
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 glitched locust .5x Isaac's damage"/>
 	</collectible>
@@ -1511,7 +1511,7 @@
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust .75x Isaac's damage"/>
 	</collectible>
 	<collectible id="319">
-		<info text="Familiar that bounces around the room, firing shots with Isaac's tear effects"/>
+		<info text="Familiar that follows Isaac and fires randomly in cardinal directions with his tear effects."/>
 		<info text="Tears deal 75% of Isaac's damage"/>
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust 1x Isaac's damage"/>
 	</collectible>
@@ -1624,7 +1624,7 @@
 	<collectible id="340">
 		<info text="Decreases Isaac's size"/>
 		<info text="Spawns a random pill"/>
-		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust 75x Isaac's damage"/>
+		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust .75x Isaac's damage"/>
 	</collectible>
 	<collectible id="341">
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust 1.5x Isaac's damage"/>
@@ -2408,7 +2408,7 @@
 	<collectible id="489">
 		<info text="Triggers the reroll effect of another dice item"/>
 		<info text="Allows Isaac to select the dice effect for each activation"/>
-		<info text="Press the drop key to cycle through the D1, D4, D6, D8, D10, D12, D20, and D100"/>
+		<info text="Press the drop key to cycle through the D1, D4, D6, D7, D8, D10, D12, D20, D100, and D Infinity"/>
 		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 rerolling locust 2x Isaac's damage"/>
 		<info collectible="584" text="&lt;color=0xFF4bb3e4&gt;x1 middle wisp - 2 hp - 3 damage"/>
 		<info collectible="584" text="&lt;color=0xFF4bb3e4&gt;Spawns an additional wisp with an effect based on the die used"/>
@@ -3407,7 +3407,6 @@
 	</collectible>
 	<collectible id="668">
 		<info text="Triggers the ascent to the Backwards Path"/>
-		<info collectible="706" text="&lt;color=0xFFc30404&gt;x1 locust .5x Isaac's damage"/>
 	</collectible>
 	<collectible id="669">
 		<info text="Increases chance of finding devil rooms, angel rooms, and planetariums"/>
@@ -4228,7 +4227,7 @@
 		<info collectible="439" tag="1" text="1% chance for destroyed rocks to spawn a crawlspace"/>
 	</trinket>
 	<trinket id="75">
-		<info notcollectible="439" tag="2" text="Mimics the effect of a random trinket each room"/>
+		<info notcollectible="439" text="Mimics the effect of a random trinket each room"/>
 		<info notcollectible="439" tag="1" text="The effect is increased where possible"/>
 		<info collectible="439" tag="2" text="The effect is increased where possible"/>
 		<info collectible="439" tag="1" text="The effect is further increased where possible"/>
@@ -4263,7 +4262,7 @@
 		<info text="Increased damage for each evil item held"/>
 	</trinket>
 	<trinket id="81">
-		<info notcollectible="439" text="Doubles the duration of invincibility after talking damage"/>
+		<info text="Doubles the duration of invincibility after talking damage"/>
 		<info notcollectible="439" tag="1" text="Doubles the effect"/>
 		<info collectible="439" tag="2" text="Doubles the effect"/>
 		<info collectible="439" tag="1" text="Triples the effect"/>
@@ -4335,6 +4334,9 @@
 		<info collectible="439" tag="2" text="Destroyed black poops have a 7% chance to spawn a black heart"/>
 		<info collectible="439" tag="1" text="100% chance for poops to be replaced with black poops"/>
 		<info collectible="439" tag="1" text="Destroyed black poops have a 10% chance to spawn a black heart"/>
+	</trinket>
+	<trinket id="92">
+		<info text="Stats above their base values get an additional boost"/>
 	</trinket>
 	<trinket id="93">
 		<info text="33% chance to gain the Skatole effect for the room"/>
@@ -4434,7 +4436,7 @@
 		<info collectible="439" tag="1" text="Being hit by an explosion has a 33% chance to destroy the trinket and spawn 3 coins, 3 keys, and 3 trinkets"/>
 	</trinket>
 	<trinket id="109">
-		<info notcollectible="439" tag="2" text="Familiars will stick in their relative positions to Isaac"/>
+		<info text="Familiars will stick in their relative positions to Isaac"/>
 		<info notcollectible="439" tag="1" text="Tapping the drop button will cycle familiars into various formations"/>
 		<info collectible="439" tag="2" text="Tapping the drop button will cycle familiars into various formations"/>
 		<info collectible="439" tag="1" text="Tapping the drop button will cycle familiars into various formations"/>
@@ -4452,7 +4454,7 @@
 		<info collectible="439" tag="1" text="A more options treasure room will appear in The Womb and Corpse floors"/>
 	</trinket>
 	<trinket id="112">
-		<info notcollectible="439" tag="2" text="Treasure rooms will always contain a Restock Machine"/>
+		<info text="Treasure rooms will always contain a Restock Machine"/>
 		<info notcollectible="439" tag="1" text="The Restock Machine has a lower chance of blowing up"/>
 		<info collectible="439" tag="2" text="The Restock Machine has a lower chance of blowing up"/>
 		<info collectible="439" tag="1" text="The Restock Machine has a lower chance of blowing up"/>
@@ -4500,7 +4502,7 @@
 		<info collectible="439" tag="1" text="Heals all of Isaac's empty red hearts when entering a new floor"/>
 	</trinket>
 	<trinket id="120">
-		<info notcollectible="439" tag="2" text="Fully charges Isaac's active item when entering a new boss room"/>
+		<info text="Fully charges Isaac's active item when entering a new boss room"/>
 		<info notcollectible="439" tag="1" text="Active item is overcharged"/>
 		<info collectible="439" tag="2" text="Active item is overcharged"/>
 		<info collectible="439" tag="1" text="Active item is overcharged"/>
@@ -4527,7 +4529,7 @@
 		<info collectible="439" tag="1" text="Angels drop a soul heart when killed"/>
 	</trinket>
 	<trinket id="124">
-		<info notcollectible="439" tag="2" text="Keeps the last door Isaac went through open"/>
+		<info text="Keeps the last door Isaac went through open"/>
 		<info notcollectible="439" tag="1" text="Boss Rush exit remains open"/>
 		<info collectible="439" tag="2" text="Boss Rush exit remains open"/>
 		<info collectible="439" tag="1" text="Boss Rush and challenge room exits remain open"/>
@@ -4651,11 +4653,11 @@
 	</trinket>
 	<trinket id="143">
 		<info text="Active items no longer gain charge from completing rooms"/>
-		<info notcollectible="439" tag="2" text="20% chance to spawn a lil' battery as a room-clear reward"/>
-		<info notcollectible="439" tag="2" text="Chance increases with luck"/>
+		<info text="20% chance to spawn a lil' battery as a room-clear reward"/>
 		<info notcollectible="439" tag="1" text="33% chance to spawn a lil' battery as a room-clear reward"/>
 		<info collectible="439" tag="2" text="33% chance to spawn a lil' battery as a room-clear reward"/>
 		<info collectible="439" tag="1" text="33% chance to spawn a lil' battery as a room-clear reward"/>
+		<info notcollectible="439" tag="2" text="Chance increases with luck"/>
 	</trinket>
 	<trinket id="144">
 		<info text="Missed shots turn 90 degrees to target enemies"/>
@@ -4852,10 +4854,10 @@
 		<info collectible="439" tag="1" text="20% chance to not consume the trinket"/>
 	</trinket>
 	<trinket id="174">
-		<info notcollectible="439" tag="2" text="+10% Devil Deal chance"/>
-		<info notcollectible="439" tag="1" text="+15% Devil Deal chance"/>
-		<info collectible="439" tag="2" text="+15% Devil Deal chance"/>
-		<info collectible="439" tag="1" text="+20% Devil Deal chance"/>
+		<info notcollectible="439" tag="2" text="+10% Devil/Angel Deal chance"/>
+		<info notcollectible="439" tag="1" text="+15% Devil/Angel Deal chance"/>
+		<info collectible="439" tag="2" text="+15% Devil/Angel Deal chance"/>
+		<info collectible="439" tag="1" text="+20% Devil/Angel Deal chance"/>
 		<info text="Krampus cannot spawn in devil rooms"/>
 		<info text="Devil rooms are replaced with special variants"/>
 	</trinket>
@@ -5327,6 +5329,7 @@
 	<card id="12">
 		<info text="For the current room:"/>
 		<info notcollectible="451" text="+1 health"/>
+		<info text="1.5x damage multiplier"/>
 		<info notcollectible="451" text="+0.3 speed"/>
 		<info notcollectible="451" text="+0.3 damage"/>
 		<info notcollectible="451" text="+2.5 range"/>
